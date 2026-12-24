@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Wedding of Bayu dan anna</title>
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box;font-family:'Poppins',sans-serif}
+  body{background: linear-gradient( rgba(0,0,0.45),rgba(0,0,0,0.45)), url('bayudananna1.jpeg') center/cover fixed;
+  color:white;
+  overflow-x:hidden
+}
+  .hero{
+    min-height:100vh;
+    background: linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url('bayudananna.jpeg') center/cover;
+    display:flex;flex-direction:column;align-items:center;justify-content:center;
+    text-align:center;color:white;padding:20px;
+  }
+  .hero p{letter-spacing:3px;font-size:13px;text-transform:uppercase;margin-bottom:10px}
+  .hero h1{font-family:'Great Vibes',cursive;font-size:64px;line-height:1.1;font-weight:400}
+  .hero h2{font-weight:300;margin:15px 0 5px;font-size:18px}
+  .date-box{background:rgba(255,255,255,0.15);backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,0.4);padding:15px 25px;border-radius:15px;margin:20px 0}
+  .date-box b{font-size:22px;letter-spacing:1px}
+  .btn{background:#c9a86a;color:white;border:none;padding:15px 30px;border-radius:50px;font-size:16px;font-weight:600;cursor:pointer;box-shadow:0 10px 25px rgba(0,0,0,0.3)}
+  .btn:hover{background:#b89252}
+  .section{max-width:650px;margin:auto;padding:50px 20px;text-align:center}
+  .section h3{font-family:'Great Vibes',cursive;font-size:42px;color:#8a6d3b;margin-bottom:10px}
+  .card{background:white;padding:30px 20px;border-radius:20px;box-shadow:0 10px 30px rgba(0,0,0,0.08);margin:20px 0}
+  .nama{font-family:'Great Vibes',cursive;font-size:38px;color:#8a6d3b}
+  .ortu{font-size:13px;color:#777;margin-top:5px;line-height:1.6}
+  .count{display:flex;gap:10px;justify-content:center;margin:20px 0}
+  .count div{background:#4a3a32;color:white;width:70px;height:70px;border-radius:15px;display:flex;flex-direction:column;align-items:center;justify-content:center}
+  .count b{font-size:22px}
+  .count span{font-size:11px}
+  input,select,textarea{width:100%;padding:13px;border:1px solid #ddd;border-radius:12px;margin:8px 0;font-size:14px}
+  .footer{padding:30px 20px;text-align:center;font-size:12px;color:#999}
+  .hidden{display:none}
+  .card p{color:#4a3a32 !important}
+  .card p{color:#4a3a32 !important}
+</style>
+</head>
+<body>
+  <audio  id="music" loop>
+    <source src="basong.mp3" type="audio/mpeg">
+  </audio>
+
+<!-- HALAMAN AWAL / COVER -->
+<div class="hero" id="cover">
+  <p>The Wedding Of</p>
+  <h1>Bayu & Anna</h1>
+  <h2>Minggu, 10 Januari 2027</h2>
+  <p>Pekalongan, Jawa Tengah</p>
+
+  <div class="date-box">
+    <b>Kepada Yth.</b><br>
+    <span id="tamu">Bapak / Ibu / Saudara/i</span><br>
+    <small>Di Tempat</small>
+  </div>
+
+  <p style="font-size:14px;max-width:500px;line-height:1.7">
+    Dengan penuh rasa syukur dan bahagia, kami mengundang Bapak/Ibu/Saudara/i
+    untuk hadir dan memberikan doa restu pada hari bahagia kami.
+  </p>
+  <br>
+  <button class="btn" onclick="bukaUndangan();document.getElementById('music').play()">💌 Buka Undangan</button>
+</div>
+
+<!-- ISI UNDANGAN -->
+<div id="isi" class="hidden">
+
+  <div class="section">
+    <p>بِسْمِ اللَّهِ الرَّحْمَٰنِ الرَّحِيمِ</p>
+    <br>
+    <p style="line-height:1.8;font-size:15px">
+      Assalamualaikum Warahmatullahi Wabarakatuh<br><br>
+      Dengan memohon rahmat dan ridho Allah SWT, kami bermaksud
+      menyempurnakan separuh agama kami dalam ikatan suci pernikahan.
+    </p>
+    <br>
+    <p style="font-style:italic;font-size:14px;line-height:1.8">
+      "Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri,
+      agar kamu merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang."<br>
+      <b>(QS. Ar-Rum: 21)</b>
+    </p>
+  </div>
+
+  <div class="section">
+    <h3>Mempelai</h3>
+    <div class="card">
+      <img src="bayu1.jpg" style="width:120px;height:120px;object-fit:cover;object-position:top;border-radius:50%;border:4px solid #c9a86a">
+      <div class="nama">Bayu pratama aji</div>
+      <p><b>Putra dari</b></p>
+      <p class="ortu">Bapak Bambang Pratama<br>Ibu Siti Aminah<br>Desa Jetak lengkong,Wonopringgo</p>
+    </div>
+    <div style="font-size:28px">❤️</div>
+    <div class="card">
+      <img src="anna1.jpg" style="width:120px;height:120px;object-fit:cover;object-position:top;border-radius:50%;border:4px solid #c9a86a">
+      <div class="nama">Anna Ayu lestari</div>
+      <p><b>Putri dari</b></p>
+      <p class="ortu">Bapak Ahmad Dahlan<br>Ibu Nur Aini<br>Desa Pekiringan Ageng,Kajen</p>
+    </div>
+  </div>
+
+  <div class="section">
+    <h3>Hitung Mundur</h3>
+    <p>Menuju Hari Bahagia Kami</p>
+    <div class="count">
+      <div><b id="d">00</b><span>Hari</span></div>
+      <div><b id="h">00</b><span>Jam</span></div>
+      <div><b id="m">00</b><span>Menit</span></div>
+      <div><b id="s">00</b><span>Detik</span></div>
+    </div>
+  </div>
+
+  <div class="section">
+    <h3>Akad & Resepsi</h3>
+    <div class="card">
+      <p>🕌 <b>AKAD NIKAH</b></p>
+      <p>Minggu, 10 Januari 2027<br>Pukul 08.00 - 10.00 WIB<br>Rumah Mempelai Putri<br>Desa Pekiringan Ageng,Kajen</p>
+      <br><hr><br>
+      <p>🎉 <b>RESEPSI</b></p>
+      <p>Minggu, 10 Januari 2027<br>Pukul 13.00 - 15.00 WIB<br>Rumah Mempelai putri<br>Desa Pekiringan Ageng,Kajen</p>
+      <br>
+      <a href="https://maps.google.com/?q=Masjid+Agung+Pekalongan" target="_blank"><button class="btn" style="padding:12px 20px;font-size:14px">📍 Lihat Lokasi</button></a>
+    </div>
+  </div>
+
+  <div class="section">
+    <h3>Konfirmasi Kehadiran</h3>
+    <div class="card" style="text-align:left">
+      <label>Nama Lengkap</label>
+      <input type="text" id="namaTamu" placeholder="Tulis nama ">
+      <label>Konfirmasi</label>
+      <select id="hadir">
+        <option>Hadir, InsyaAllah</option>
+        <option>Berhalangan</option>
+        <option>Masih Ragu</option>
+      </select>
+      <label>Ucapan / Doa</label>
+      <textarea rows="3" placeholder="Tulis doa terbaik untuk kedua mempelai..."></textarea>
+      <button class="btn" style="width:100%" onclick="kirim()">Kirim Konfirmasi</button>
+      <p id="pesan" style="text-align:center;color:green;margin-top:10px"></p>
+    </div>
+  </div>
+
+  <div class="section">
+    <h3>Terima Kasih</h3>
+    <p style="line-height:1.8">
+      Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila
+      Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu kepada kedua mempelai.
+      <br><br>
+      Atas kehadiran serta doa yang diberikan, kami mengucapkan terima kasih yang sebesar-besarnya.
+      <br><br>
+      Wassalamualaikum Warahmatullahi Wabarakatuh
+      <br><br>
+      <b>Kami yang berbahagia,</b>
+    </p>
+    <div style="font-family:'Great Vibes',cursive;font-size:42px;color:#8a6d3b;margin-top:10px">Bayu & Anna</div>
+    <p>Beserta Keluarga Besar</p>
+  </div>
+<!-- HALAMAN REKENING -->
+<div class="gift"
+  style="background:transparent">
+  <p class="judul-kecil">TANDA KASIH</p>
+  <h2 class="judul-besar">Wedding Gift</h2>
+  <p class="teks">Doa restu Anda adalah hadiah terindah.<br>Tapi jika ingin memberi tanda kasih, bisa lewat sini ya 🙏</p>
+
+  <!-- REKENING 1 - BAYU -->
+  <div class="kartu-rek">
+    <img src="bca.jpeg" style="width:120px;height:auto "class="logo-bank">"
+    <p class="norek" id="rek1" style="color:#000">678156787908111</p>
+    <p class="nama">a.n Bayu</p>
+    <button class="btn-copy" onclick="salin('rek1')">Salin Nomor</button>
+  </div>
+
+  <!-- REKENING 2 - ANNA -->
+  <div class="kartu-rek">
+    <img src="bri.jpeg" style="width:80px;height:auto"class="logo-bank">"
+    <p class="norek" id="rek2" style="color:#000"></p>
+    <p class="nama">a.n Anna</p>
+    <button class="btn-copy" onclick="salin('rek2')">Salin Nomor</button>
+  </div>
+
+  <!-- E-WALLET -->
+  <div class="kartu-rek">
+    <img src="dana.jpeg" style="width:120px;height:auto;display:block;margin:0 auto"class="logo-bank">"
+    <p class="norek" id="rek3" style="color:#000">081234567890</p>
+    <p class="nama">a.n Bayu</p>
+    <button class="btn-copy" onclick="salin('rek3')">Salin Nomor</button>
+  </div>
+
+  <p class="terima">Terima kasih banyak ❤️<br>Bayu & Anna</p>
+</div>
+
+<style>
+.gift{
+  background:#000;
+  color:#fff;
+  text-align:center;
+  padding:60px 20px 80px 20px;
+  font-family:serif;
+}
+.judul-kecil{
+  color:#d4af37;
+  letter-spacing:4px;
+  font-size:13px;
+  margin:0;
+}
+.judul-besar{
+  color:#d4af37;
+  font-size:36px;
+  margin:10px 0;
+}
+.teks{
+  font-size:15px;
+  line-height:1.6;
+  opacity:0.8;
+}
+.kartu-rek{
+  background:#fff;
+  border:1px solid #d4af37;
+  border-radius:15px;
+  padding:20px;
+  margin:20px auto;
+  max-width:320px;
+}
+.bank{
+  color:#000;
+  font-weight:bold;
+  font-size:18px;
+  margin:0;
+  letter-spacing:2px;
+}
+.norek{
+  font-size:22px;
+  letter-spacing:2px;
+  margin:10px 0 5px 0;
+}
+.nama{
+  font-size:14px;
+  opacity:0.7;
+  margin:0 0 15px 0;
+}
+.btn-copy{
+  background:#d4af37;
+  color:#000;
+  border:none;
+  padding:10px 25px;
+  border-radius:20px;
+  font-weight:bold;
+  cursor:pointer;
+}
+.terima{
+  margin-top:30px;
+  font-size:15px;
+  line-height:1.6;
+}
+</style>
+<!-- HALAMAN GALERI -->
+<div class="galeri" style="background:transparent">
+  <p class="judul-kecil">OUR MOMENTS</p>
+  <h2 class="judul-besar">Galeri Prewedding</h2>
+  <p class="teks">Momen bahagia kami berdua ❤️</p>
+
+  <div class="grid-galeri">
+    <div class="foto foto-tinggi" onclick="bukaFoto(this)"><img src="1.jpeg"></div>
+    <div class="foto" onclick="bukaFoto(this)"><img src="2.jpeg"></div>
+    <div class="foto" onclick="bukaFoto(this)"><img src="3.jpeg"></div>
+    <div class="foto" onclick="bukaFoto(this)"><img src="4.jpeg"></div>
+    <div class="foto foto-tinggi" onclick="bukaFoto(this)"><img src="5.jpeg"></div>
+    <div class="foto" onclick="bukaFoto(this)"><img src="6.jpeg"></div>
+  </div>
+
+  <p class="terima">Bayu & Anna ❤️</p>
+</div>
+
+<!-- KLIK FOTO JADI GEDE -->
+<div id="popup" onclick="tutupFoto()">
+  <img id="fotoGede" src="">
+  <p style="color:#fff; font-size:14px;">Klik dimana aja buat tutup ✕</p>
+</div>
+
+<style>
+.galeri{
+  text-align:center;
+  padding:60px 15px 80px 15px;
+  font-family:serif;
+  color:#fff;
+}
+.judul-kecil{
+  color:#d4af37;
+  letter-spacing:4px;
+  font-size:13px;
+  margin:0;
+}
+.judul-besar{
+  color:#d4af37;
+  font-size:36px;
+  margin:10px 0;
+}
+.teks{
+  font-size:15px;
+  opacity:0.8;
+}
+.grid-galeri{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px;
+  max-width:600px;
+  margin:25px auto 0 auto;
+}
+.foto{
+  border-radius:15px;
+  overflow:hidden;
+  border:1px solid #d4af37;
+  height:200px;
+  cursor:pointer;
+}
+.foto-tinggi{
+  height:412px;
+  grid-row:span 2;
+}
+.foto img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  display:block;
+}
+#popup{
+  display:none;
+  position:fixed;
+  top:0; left:0;
+  width:100%; height:100%;
+  background:rgba(0,0,0,0.9);
+  z-index:9999;
+  text-align:center;
+  padding-top:60px;
+}
+#popup img{
+  width:90%;
+  max-width:500px;
+  border-radius:15px;
+  border:2px solid #d4af37;
+}
+</style>
+
+<script>
+function bukaFoto(el){
+  var src = el.querySelector('img').src;
+  document.getElementById('fotoGede').src = src;
+  document.getElementById('popup').style.display = 'block';
+}
+function tutupFoto(){
+  document.getElementById('popup').style.display = 'none';
+}
+</script>
+<script>
+function salin(id){
+  var teks = document.getElementById(id).innerText;
+  navigator.clipboard.writeText(teks);
+  alert('Nomor rekening tersalin: ' + teks);
+}
+</script>
+  <div class="footer">Made with Arbanni  | Undangan Digital</div>
+</div>
+
+<script>
+function bukaUndangan(){
+  document.getElementById('cover').style.display='none';
+  document.getElementById('isi').classList.remove('hidden');
+  window.scrollTo(0,0);
+  // Ambil nama dari link ?to=Nama
+  const url = new URLSearchParams(window.location.search);
+  const nama = url.get('to');
+  if(nama){ document.getElementById('tamu').innerText = nama; }
+}
+function kirim(){
+  const n = document.getElementById('namaTamu').value;
+  if(!n){ alert('Isi nama dulu ya, Mas'); return; }
+  document.getElementById('pesan').innerText = 'Terima kasih '+n+', konfirmasi Mas sudah terkirim!';
+}
+const target = new Date('2027-01-10T08:00:00').getTime();
+setInterval(()=>{
+  const now = new Date().getTime();
+  const selisih = target - now;
+  document.getElementById('d').innerText = Math.floor(selisih/(1000*60*60*24));
+  document.getElementById('h').innerText = Math.floor((selisih%(1000*60*60*24))/(1000*60*60));
+  document.getElementById('m').innerText = Math.floor((selisih%(1000*60*60))/(1000*60));
+  document.getElementById('s').innerText = Math.floor((selisih%(1000*60))/1000);
+},1000);
+</script>
+     <script>
+   const params = new URLSearchParams(window.location.search);
+   const nama = params.get('to');
+   if (nama) {
+     document.getElementById('tamu').textContent = decodeURIComponent(nama);
+   }
+   </script>
+</body>
+</html>
