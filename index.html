@@ -390,5 +390,12 @@ setInterval(()=>{
   document.getElementById('s').innerText = Math.floor((selisih%(1000*60))/1000);
 },1000);
 </script>
+    <script>
+   const params = new URLSearchParams(window.location.search);
+   const nama = params.get('to');
+   if (nama) {
+     document.getElementById('tamu').textContent = decodeURIComponent(nama);
+   }
+   </script>
 </body>
 </html>
